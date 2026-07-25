@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Logs
+train_log.txt
+
+# Trained model artifacts
+Model/*.h5
+Model/Untitled
+
+# Dataset
+data/train/
+data/test/
