@@ -2,7 +2,7 @@
   <img src="logo.png" alt="Photo to Emoji logo" width="180">
 </p>
 
-<h1 align="center">Photo to Emoji</h1>
+<h1 align="center"> your_emoji</h1>
 
 <p align="center">
   Real-time facial emotion recognition that mirrors your webcam feed as an emoji.
